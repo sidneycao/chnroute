@@ -2520,7 +2520,6 @@ add address=103.205.120.0/22 list=CNIP
 add address=103.205.136.0/22 list=CNIP
 add address=103.205.158.64/26 list=CNIP
 add address=103.205.158.128/25 list=CNIP
-add address=103.205.162.0/24 list=CNIP
 add address=103.205.188.0/22 list=CNIP
 add address=103.205.192.0/21 list=CNIP
 add address=103.205.200.0/22 list=CNIP
